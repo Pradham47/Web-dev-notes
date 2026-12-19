@@ -1,0 +1,33 @@
+/* p{
+    position: static;
+} */
+
+div {
+  display: inline-block;
+  width: 150px;
+  height: 150px;
+  background-color: aqua;
+  border: 1px solid black;
+}
+
+#box-3 {
+  /* Position is relative to it's actual normal position. We need to specify left, right etc values */
+  /* absolute is position relative to it's nearest ancestor which has a non static position. If no such parent exists, it is positioned as per body*/
+  position: absolute;
+  top: 100px;
+  left: 50px;
+}
+/* #box-1 {
+  It will be fixed in it's position relative to viewport */
+  /* position: fixed;
+} */
+.wrapper {
+  height: 1000px;
+  width: 100vw;
+  background-color: yellow;
+}
+#box-4 {
+  /* It is combination of relative and fixed. - Before scrolling: The element behaves like a normal element, - During scrolling: The element moves along with the page, - After reaching the specified position: The element sticks there, - When its parent container ends: The sticky element stops sticking. */
+  position: sticky;
+  top: 10px;
+}

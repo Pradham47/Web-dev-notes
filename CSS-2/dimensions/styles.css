@@ -1,0 +1,14 @@
+.box{
+    /* This is the max height of the content, after that, content overflows.  */
+    max-height: 100px;
+    border: 1px solid black;
+    /* To handle the overflow :*/
+    overflow: scroll;
+
+}
+.mydiv{
+    border: 1px solid black;
+    margin: 10px;
+    /* This is the min height the box occupies, if the content takes more space, the box size increases automatically */
+    min-height: 100px;
+}

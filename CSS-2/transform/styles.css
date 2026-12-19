@@ -1,0 +1,10 @@
+.box {
+  background-color: aqua;
+  /* first is horizontal, next is vertical */
+  /* transform: translate(10px, 20px); */
+  /* transform: rotate(-45deg); */
+  margin: 200px;
+  /* first attribute : streches horizontal, Second : vertical */
+  /* transform: scale(1, 4); */
+  transform: skew(45deg);
+}
