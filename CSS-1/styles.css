@@ -1,0 +1,19 @@
+p {
+  color: red;
+  font-size: larger;
+}
+.green {
+  color: green;
+}
+.blue {
+  color: blue;
+}
+button{
+    color: red;
+}
+#intro-para{
+    background-color: aqua;
+}
+button:hover{
+    color: yellow;
+}
