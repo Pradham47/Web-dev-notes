@@ -1,0 +1,60 @@
+.container{
+    height: 400px;
+    border: 2px solid green;
+    display: flex; 
+    /* changes the direction of flex which is horizontal by default */
+    /* flex-direction: column; */
+    /* There are also row-reverse, coloumn-reverse */
+    
+    /* elements shift to the next line if the width of parent decreases */
+    /* wrap-reverse : Elements wrap in the reverse direction */
+    flex-wrap: wrap;
+
+    /* justify-content: space-between; */
+    /* flex-start : All elements get aligned at the left end
+    flex-end : All elements get alingened to the right end 
+    center : All elements come to the center
+    space-around : Equal space BETWEEN each element and unequal space from the border
+    space-evenly : space is distributed evenly around and between the elements
+    space-between : Space is distributed between the elements, no space b/w border and first element */
+
+    /* align items across cross axis  */
+    /* align-items: ; */
+    /* same properties as above */
+
+    /* used to handle space between multiple rows  */
+    /* align-content: ; */
+
+    /* gap: 10px; gives gap between elements. */
+
+    align-items: center;
+    justify-content: center;
+
+
+
+
+}
+
+.box{
+    border: 1px solid brown;
+    background-color: aqua;
+    width: 60px;
+    height: 60px;
+}
+#box1{
+    /* order of all elements initially = 1, change pushes elements to the end. Values get arranged in increasing order*/
+    order: 2;
+
+    /* grows and occupies more space */
+    flex-grow: 1;
+
+    /* shrinks with greater speed compared to other elements */
+    flex-shrink: 4;
+
+    /* gives fixed width to the element intially but later expands with content  */
+    flex-basis: 100px;
+
+    /* only one item gets aligned 
+    align-self: ; */
+
+}
